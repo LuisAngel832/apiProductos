@@ -8,4 +8,5 @@ import com.example.apiProductos.Model.Producto;
 
 public interface ProductoRepository extends JpaRepository<Producto, Long> {     
     Optional<Producto> findBySku(String sku);
+    
 }
